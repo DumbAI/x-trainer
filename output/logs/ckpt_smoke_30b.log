@@ -1,0 +1,76 @@
++ cd /home/noetik/workspace/x-trainer
++ C=configs/qwen3_30b_a3b_base_fineweb.toml
++ D=/scratch-nvme/x-trainer-data/checkpoints/smoke
++ COMMON='--train.global_batch=32 --train.eval_every=0 --train.out_dir=output/perf --optim.warmup_steps=2'
++ export OMP_NUM_THREADS=1
++ OMP_NUM_THREADS=1
++ rm -rf /scratch-nvme/x-trainer-data/checkpoints/smoke 'output/perf/smoke_ckpt_*'
++ .venv/bin/torchrun --nproc-per-node 8 -m xtrainer.train configs/qwen3_30b_a3b_base_fineweb.toml --train.global_batch=32 --train.eval_every=0 --train.out_dir=output/perf --optim.warmup_steps=2 --train.steps=2 --train.ckpt_every=2 --train.ckpt_dir=/scratch-nvme/x-trainer-data/checkpoints/smoke --train.run_name=smoke_ckpt_a
+[08:38:11] loaded /scratch-nvme/x-trainer-data/models/Qwen3-30B-A3B-Base in 6s
+[08:38:13] world=8 dense: GTP8 x replica1 | experts: EP8 x EGTP1 x replica1 | params total 30.532B active 3.353B | global batch 32 x 4096 tokens, micro 4, accum 1
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[08:38:50] step      1 | loss 1.9497 aux 0.0018 | gnorm 0.620 | lr 5.00e-06 | 37112 ms/step 441 tok/s/gpu 10 TFLOP/s/gpu MFU 1.0% | mem 53.6/55.4 GB
+[08:38:52] step      2 | loss 1.9467 aux 0.0018 | gnorm 0.660 | lr 1.00e-05 | 2167 ms/step 7,561 tok/s/gpu 175 TFLOP/s/gpu MFU 17.6% | mem 56.7/62.3 GB
+[08:39:52] saved checkpoint /scratch-nvme/x-trainer-data/checkpoints/smoke/ckpt_0000002
+
+real	2m24.449s
+user	6m41.236s
+sys	7m2.859s
++ du -sh /scratch-nvme/x-trainer-data/checkpoints/smoke/ckpt_0000002
+228G	/scratch-nvme/x-trainer-data/checkpoints/smoke/ckpt_0000002
++ .venv/bin/torchrun --nproc-per-node 8 -m xtrainer.train configs/qwen3_30b_a3b_base_fineweb.toml --train.global_batch=32 --train.eval_every=0 --train.out_dir=output/perf --optim.warmup_steps=2 --train.steps=3 --train.ckpt_every=0 --train.resume=/scratch-nvme/x-trainer-data/checkpoints/smoke/ckpt_0000002 --train.run_name=smoke_ckpt_b
+[08:40:54] world=8 dense: GTP8 x replica1 | experts: EP8 x EGTP1 x replica1 | params total 30.532B active 3.353B | global batch 32 x 4096 tokens, micro 4, accum 1
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[08:41:29] step      3 | loss 2.0474 aux 0.0018 | gnorm 0.599 | lr 1.00e-05 | 35230 ms/step 465 tok/s/gpu 11 TFLOP/s/gpu MFU 1.1% | mem 56.8/61.5 GB
++ .venv/bin/torchrun --nproc-per-node 8 -m xtrainer.train configs/qwen3_30b_a3b_base_fineweb.toml --train.global_batch=32 --train.eval_every=0 --train.out_dir=output/perf --optim.warmup_steps=2 --train.steps=3 --train.ckpt_every=0 --train.run_name=smoke_ckpt_c
+[08:42:13] loaded /scratch-nvme/x-trainer-data/models/Qwen3-30B-A3B-Base in 6s
+[08:42:14] world=8 dense: GTP8 x replica1 | experts: EP8 x EGTP1 x replica1 | params total 30.532B active 3.353B | global batch 32 x 4096 tokens, micro 4, accum 1
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[08:42:45] step      1 | loss 1.9497 aux 0.0018 | gnorm 0.620 | lr 5.00e-06 | 30818 ms/step 532 tok/s/gpu 12 TFLOP/s/gpu MFU 1.2% | mem 53.6/55.4 GB
+[08:42:47] step      2 | loss 1.9469 aux 0.0018 | gnorm 0.667 | lr 1.00e-05 | 2133 ms/step 7,681 tok/s/gpu 177 TFLOP/s/gpu MFU 17.9% | mem 56.7/62.9 GB
+[08:42:49] step      3 | loss 2.0472 aux 0.0018 | gnorm 0.599 | lr 1.00e-05 | 1892 ms/step 8,658 tok/s/gpu 200 TFLOP/s/gpu MFU 20.2% | mem 56.8/62.9 GB

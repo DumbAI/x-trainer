@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+
+# Regenerable artifacts kept out of git: torch profiler traces (55-90 MB each) and the dumps every test run rewrites
+output/**/trace_*.json
+output/tests/

@@ -1,0 +1,334 @@
+[17:06:02] world=8 dense: GTP8 x replica1 | experts: EP8 x EGTP1 x replica1 | params total 15.577B active 1.988B | global batch 128 x 4096 tokens, micro 2, accum 8
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[17:06:21] step      0 | val loss 12.3727
+[17:06:26] step      1 | loss 12.3812 aux 0.0278 | gnorm 6.845 | lr 3.00e-06 | 5628 ms/step 11,645 tok/s/gpu 145 TFLOP/s/gpu MFU 14.7% | mem 44.7/46.9 GB
+[17:07:00] step     10 | loss 9.9765 aux 0.0351 | gnorm 2.698 | lr 3.00e-05 | 3772 ms/step 17,373 tok/s/gpu 217 TFLOP/s/gpu MFU 21.9% | mem 61.5/63.0 GB
+[17:07:42] step     20 | loss 8.8769 aux 0.0211 | gnorm 1.498 | lr 6.00e-05 | 4234 ms/step 15,479 tok/s/gpu 193 TFLOP/s/gpu MFU 19.5% | mem 61.7/63.0 GB
+[17:08:24] step     30 | loss 7.9837 aux 0.0158 | gnorm 1.007 | lr 9.00e-05 | 4107 ms/step 15,958 tok/s/gpu 199 TFLOP/s/gpu MFU 20.1% | mem 63.9/65.5 GB
+[17:09:05] step     40 | loss 7.5889 aux 0.0191 | gnorm 1.622 | lr 1.20e-04 | 4169 ms/step 15,721 tok/s/gpu 196 TFLOP/s/gpu MFU 19.8% | mem 64.6/66.7 GB
+[17:09:45] step     50 | loss 7.3491 aux 0.0196 | gnorm 1.684 | lr 1.50e-04 | 3944 ms/step 16,617 tok/s/gpu 207 TFLOP/s/gpu MFU 21.0% | mem 64.6/66.7 GB
+[17:10:22] step     60 | loss 7.1844 aux 0.0187 | gnorm 2.026 | lr 1.80e-04 | 3702 ms/step 17,705 tok/s/gpu 221 TFLOP/s/gpu MFU 22.3% | mem 64.6/66.7 GB
+[17:10:57] step     70 | loss 6.9974 aux 0.0179 | gnorm 1.797 | lr 2.10e-04 | 3575 ms/step 18,329 tok/s/gpu 229 TFLOP/s/gpu MFU 23.1% | mem 64.6/66.7 GB
+[17:11:32] step     80 | loss 6.7886 aux 0.0167 | gnorm 2.147 | lr 2.40e-04 | 3478 ms/step 18,841 tok/s/gpu 235 TFLOP/s/gpu MFU 23.8% | mem 64.6/66.7 GB
+[17:12:07] step     90 | loss 6.6363 aux 0.0170 | gnorm 1.632 | lr 2.70e-04 | 3429 ms/step 19,111 tok/s/gpu 238 TFLOP/s/gpu MFU 24.1% | mem 64.6/66.7 GB
+[17:12:40] step    100 | loss 6.4761 aux 0.0171 | gnorm 1.366 | lr 3.00e-04 | 3360 ms/step 19,504 tok/s/gpu 243 TFLOP/s/gpu MFU 24.6% | mem 64.6/66.7 GB
+[17:13:13] step    110 | loss 6.2745 aux 0.0147 | gnorm 1.220 | lr 3.30e-04 | 3267 ms/step 20,061 tok/s/gpu 250 TFLOP/s/gpu MFU 25.3% | mem 64.6/66.7 GB
+[17:13:45] step    120 | loss 6.1716 aux 0.0147 | gnorm 1.006 | lr 3.60e-04 | 3239 ms/step 20,231 tok/s/gpu 252 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[17:14:17] step    130 | loss 5.9982 aux 0.0139 | gnorm 0.928 | lr 3.90e-04 | 3156 ms/step 20,765 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:14:49] step    140 | loss 5.8788 aux 0.0134 | gnorm 0.627 | lr 4.20e-04 | 3192 ms/step 20,532 tok/s/gpu 256 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[17:15:20] step    150 | loss 5.8621 aux 0.0136 | gnorm 1.636 | lr 4.50e-04 | 3102 ms/step 21,129 tok/s/gpu 264 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:15:51] step    160 | loss 5.7043 aux 0.0134 | gnorm 0.675 | lr 4.80e-04 | 3134 ms/step 20,914 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:16:22] step    170 | loss 5.7245 aux 0.0135 | gnorm 1.172 | lr 5.10e-04 | 3092 ms/step 21,194 tok/s/gpu 264 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[17:16:53] step    180 | loss 5.5118 aux 0.0136 | gnorm 0.638 | lr 5.40e-04 | 3131 ms/step 20,935 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:17:24] step    190 | loss 5.3921 aux 0.0136 | gnorm 1.072 | lr 5.70e-04 | 3079 ms/step 21,287 tok/s/gpu 266 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[17:17:55] step    200 | loss 5.3331 aux 0.0133 | gnorm 0.599 | lr 6.00e-04 | 3083 ms/step 21,258 tok/s/gpu 265 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[17:18:26] step    210 | loss 5.2229 aux 0.0131 | gnorm 0.721 | lr 6.00e-04 | 3068 ms/step 21,360 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[17:18:57] step    220 | loss 5.0271 aux 0.0130 | gnorm 0.368 | lr 6.00e-04 | 3115 ms/step 21,037 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:19:28] step    230 | loss 4.9558 aux 0.0130 | gnorm 0.460 | lr 6.00e-04 | 3147 ms/step 20,826 tok/s/gpu 260 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[17:20:00] step    240 | loss 4.9762 aux 0.0129 | gnorm 0.456 | lr 6.00e-04 | 3159 ms/step 20,743 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:20:31] step    250 | loss 4.8334 aux 0.0128 | gnorm 0.281 | lr 6.00e-04 | 3149 ms/step 20,810 tok/s/gpu 260 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:20:34] step    250 | val loss 4.7549
+[17:21:05] step    260 | loss 4.7893 aux 0.0127 | gnorm 0.694 | lr 5.99e-04 | 3117 ms/step 21,027 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:21:37] step    270 | loss 4.7212 aux 0.0134 | gnorm 0.351 | lr 5.99e-04 | 3165 ms/step 20,707 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[17:22:09] step    280 | loss 4.5915 aux 0.0128 | gnorm 0.227 | lr 5.99e-04 | 3229 ms/step 20,295 tok/s/gpu 253 TFLOP/s/gpu MFU 25.6% | mem 64.6/66.7 GB
+[17:22:40] step    290 | loss 4.6027 aux 0.0126 | gnorm 0.303 | lr 5.99e-04 | 3104 ms/step 21,112 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:23:10] step    300 | loss 4.5072 aux 0.0126 | gnorm 0.299 | lr 5.98e-04 | 3010 ms/step 21,770 tok/s/gpu 272 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[17:23:41] step    310 | loss 4.4830 aux 0.0127 | gnorm 0.386 | lr 5.98e-04 | 3047 ms/step 21,506 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[17:24:11] step    320 | loss 4.4368 aux 0.0126 | gnorm 0.250 | lr 5.98e-04 | 3033 ms/step 21,608 tok/s/gpu 270 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[17:24:42] step    330 | loss 4.3621 aux 0.0126 | gnorm 0.424 | lr 5.97e-04 | 3053 ms/step 21,466 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[17:25:12] step    340 | loss 4.3142 aux 0.0125 | gnorm 0.333 | lr 5.97e-04 | 3041 ms/step 21,548 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[17:25:43] step    350 | loss 4.2185 aux 0.0125 | gnorm 0.261 | lr 5.96e-04 | 3027 ms/step 21,652 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[17:26:13] step    360 | loss 4.1231 aux 0.0125 | gnorm 0.273 | lr 5.96e-04 | 3041 ms/step 21,550 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[17:26:50] step    370 | loss 4.1646 aux 0.0126 | gnorm 0.426 | lr 5.95e-04 | 3696 ms/step 17,732 tok/s/gpu 221 TFLOP/s/gpu MFU 22.4% | mem 64.6/66.7 GB
+[17:27:21] step    380 | loss 4.0745 aux 0.0126 | gnorm 0.215 | lr 5.95e-04 | 3118 ms/step 21,021 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:27:51] step    390 | loss 4.0945 aux 0.0126 | gnorm 0.198 | lr 5.94e-04 | 3019 ms/step 21,705 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[17:28:22] step    400 | loss 4.0347 aux 0.0126 | gnorm 0.374 | lr 5.93e-04 | 3083 ms/step 21,256 tok/s/gpu 265 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[17:28:53] step    410 | loss 4.0129 aux 0.0125 | gnorm 0.217 | lr 5.93e-04 | 3107 ms/step 21,093 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:29:24] step    420 | loss 3.9446 aux 0.0126 | gnorm 0.204 | lr 5.92e-04 | 3132 ms/step 20,923 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:29:57] step    430 | loss 3.9194 aux 0.0126 | gnorm 0.208 | lr 5.91e-04 | 3241 ms/step 20,220 tok/s/gpu 252 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[17:30:28] step    440 | loss 3.8827 aux 0.0125 | gnorm 0.181 | lr 5.90e-04 | 3137 ms/step 20,889 tok/s/gpu 261 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[17:31:00] step    450 | loss 3.8897 aux 0.0125 | gnorm 0.168 | lr 5.90e-04 | 3140 ms/step 20,871 tok/s/gpu 260 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[17:31:31] step    460 | loss 3.8342 aux 0.0126 | gnorm 0.214 | lr 5.89e-04 | 3097 ms/step 21,163 tok/s/gpu 264 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[17:32:03] step    470 | loss 3.8827 aux 0.0126 | gnorm 0.179 | lr 5.88e-04 | 3197 ms/step 20,500 tok/s/gpu 256 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:32:35] step    480 | loss 3.8102 aux 0.0126 | gnorm 0.192 | lr 5.87e-04 | 3202 ms/step 20,468 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:33:06] step    490 | loss 3.8136 aux 0.0125 | gnorm 0.216 | lr 5.86e-04 | 3162 ms/step 20,728 tok/s/gpu 259 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[17:33:38] step    500 | loss 3.8120 aux 0.0126 | gnorm 0.167 | lr 5.85e-04 | 3199 ms/step 20,490 tok/s/gpu 256 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:33:41] step    500 | val loss 3.7071
+[17:34:13] step    510 | loss 3.7414 aux 0.0125 | gnorm 0.204 | lr 5.84e-04 | 3161 ms/step 20,735 tok/s/gpu 259 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[17:34:46] step    520 | loss 3.6937 aux 0.0125 | gnorm 0.171 | lr 5.83e-04 | 3271 ms/step 20,037 tok/s/gpu 250 TFLOP/s/gpu MFU 25.3% | mem 64.6/66.7 GB
+[17:35:17] step    530 | loss 3.6730 aux 0.0125 | gnorm 0.147 | lr 5.82e-04 | 3120 ms/step 21,003 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:35:48] step    540 | loss 3.6895 aux 0.0125 | gnorm 0.153 | lr 5.81e-04 | 3114 ms/step 21,047 tok/s/gpu 263 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:36:19] step    550 | loss 3.6198 aux 0.0125 | gnorm 0.150 | lr 5.80e-04 | 3103 ms/step 21,122 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:36:51] step    560 | loss 3.6976 aux 0.0125 | gnorm 0.169 | lr 5.78e-04 | 3202 ms/step 20,468 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:37:23] step    570 | loss 3.6026 aux 0.0125 | gnorm 0.171 | lr 5.77e-04 | 3207 ms/step 20,436 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:37:55] step    580 | loss 3.6535 aux 0.0125 | gnorm 0.179 | lr 5.76e-04 | 3228 ms/step 20,305 tok/s/gpu 253 TFLOP/s/gpu MFU 25.6% | mem 64.6/66.7 GB
+[17:38:27] step    590 | loss 3.6181 aux 0.0125 | gnorm 0.163 | lr 5.75e-04 | 3198 ms/step 20,492 tok/s/gpu 256 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:38:59] step    600 | loss 3.6115 aux 0.0125 | gnorm 0.136 | lr 5.73e-04 | 3212 ms/step 20,406 tok/s/gpu 255 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[17:39:32] step    610 | loss 3.5787 aux 0.0125 | gnorm 0.148 | lr 5.72e-04 | 3228 ms/step 20,302 tok/s/gpu 253 TFLOP/s/gpu MFU 25.6% | mem 64.6/66.7 GB
+[17:40:03] step    620 | loss 3.6084 aux 0.0124 | gnorm 0.153 | lr 5.71e-04 | 3172 ms/step 20,660 tok/s/gpu 258 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[17:40:35] step    630 | loss 3.6070 aux 0.0125 | gnorm 0.176 | lr 5.69e-04 | 3205 ms/step 20,447 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:41:08] step    640 | loss 3.5539 aux 0.0125 | gnorm 0.146 | lr 5.68e-04 | 3213 ms/step 20,399 tok/s/gpu 254 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[17:41:40] step    650 | loss 3.4732 aux 0.0125 | gnorm 0.151 | lr 5.66e-04 | 3244 ms/step 20,202 tok/s/gpu 252 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[17:42:12] step    660 | loss 3.5539 aux 0.0126 | gnorm 0.234 | lr 5.65e-04 | 3197 ms/step 20,500 tok/s/gpu 256 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:42:44] step    670 | loss 3.5576 aux 0.0124 | gnorm 0.138 | lr 5.63e-04 | 3232 ms/step 20,278 tok/s/gpu 253 TFLOP/s/gpu MFU 25.6% | mem 64.6/66.7 GB
+[17:43:16] step    680 | loss 3.5163 aux 0.0124 | gnorm 0.173 | lr 5.62e-04 | 3168 ms/step 20,687 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[17:43:48] step    690 | loss 3.4740 aux 0.0125 | gnorm 0.148 | lr 5.60e-04 | 3157 ms/step 20,761 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:44:21] step    700 | loss 3.4640 aux 0.0125 | gnorm 0.142 | lr 5.59e-04 | 3303 ms/step 19,842 tok/s/gpu 248 TFLOP/s/gpu MFU 25.0% | mem 64.6/66.7 GB
+[17:44:52] step    710 | loss 3.4649 aux 0.0124 | gnorm 0.140 | lr 5.57e-04 | 3116 ms/step 21,034 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:45:23] step    720 | loss 3.4803 aux 0.0124 | gnorm 0.148 | lr 5.56e-04 | 3159 ms/step 20,747 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:45:55] step    730 | loss 3.4730 aux 0.0123 | gnorm 0.116 | lr 5.54e-04 | 3149 ms/step 20,810 tok/s/gpu 260 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[17:46:27] step    740 | loss 3.3731 aux 0.0123 | gnorm 0.121 | lr 5.52e-04 | 3171 ms/step 20,667 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[17:46:58] step    750 | loss 3.4835 aux 0.0124 | gnorm 0.145 | lr 5.50e-04 | 3102 ms/step 21,124 tok/s/gpu 264 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:47:01] step    750 | val loss 3.4034
+[17:47:31] step    760 | loss 3.4103 aux 0.0124 | gnorm 0.125 | lr 5.49e-04 | 3015 ms/step 21,735 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[17:48:01] step    770 | loss 3.4507 aux 0.0125 | gnorm 0.147 | lr 5.47e-04 | 3009 ms/step 21,777 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[17:48:33] step    780 | loss 3.4228 aux 0.0123 | gnorm 0.137 | lr 5.45e-04 | 3234 ms/step 20,264 tok/s/gpu 253 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[17:49:05] step    790 | loss 3.4317 aux 0.0123 | gnorm 0.138 | lr 5.43e-04 | 3209 ms/step 20,425 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:49:36] step    800 | loss 3.4050 aux 0.0123 | gnorm 0.148 | lr 5.41e-04 | 3111 ms/step 21,065 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:50:09] step    810 | loss 3.4603 aux 0.0123 | gnorm 0.157 | lr 5.39e-04 | 3208 ms/step 20,426 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[17:50:40] step    820 | loss 3.4817 aux 0.0123 | gnorm 0.123 | lr 5.37e-04 | 3133 ms/step 20,917 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:51:11] step    830 | loss 3.4028 aux 0.0123 | gnorm 0.119 | lr 5.36e-04 | 3146 ms/step 20,830 tok/s/gpu 260 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[17:51:43] step    840 | loss 3.3542 aux 0.0124 | gnorm 0.141 | lr 5.34e-04 | 3128 ms/step 20,950 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:52:15] step    850 | loss 3.3474 aux 0.0125 | gnorm 0.125 | lr 5.32e-04 | 3195 ms/step 20,511 tok/s/gpu 256 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[17:52:46] step    860 | loss 3.4004 aux 0.0123 | gnorm 0.130 | lr 5.29e-04 | 3183 ms/step 20,592 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[17:53:18] step    870 | loss 3.3747 aux 0.0123 | gnorm 0.126 | lr 5.27e-04 | 3124 ms/step 20,979 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:53:49] step    880 | loss 3.3658 aux 0.0122 | gnorm 0.138 | lr 5.25e-04 | 3136 ms/step 20,897 tok/s/gpu 261 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[17:54:20] step    890 | loss 3.3604 aux 0.0122 | gnorm 0.134 | lr 5.23e-04 | 3130 ms/step 20,938 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:54:52] step    900 | loss 3.3449 aux 0.0122 | gnorm 0.143 | lr 5.21e-04 | 3214 ms/step 20,394 tok/s/gpu 254 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[17:55:23] step    910 | loss 3.3089 aux 0.0123 | gnorm 0.122 | lr 5.19e-04 | 3074 ms/step 21,321 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[17:55:54] step    920 | loss 3.3411 aux 0.0123 | gnorm 0.122 | lr 5.17e-04 | 3132 ms/step 20,923 tok/s/gpu 261 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[17:56:26] step    930 | loss 3.3386 aux 0.0122 | gnorm 0.140 | lr 5.15e-04 | 3120 ms/step 21,007 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:56:58] step    940 | loss 3.3087 aux 0.0121 | gnorm 0.113 | lr 5.12e-04 | 3209 ms/step 20,420 tok/s/gpu 255 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[17:57:29] step    950 | loss 3.3010 aux 0.0123 | gnorm 0.132 | lr 5.10e-04 | 3116 ms/step 21,033 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[17:58:01] step    960 | loss 3.2936 aux 0.0122 | gnorm 0.138 | lr 5.08e-04 | 3245 ms/step 20,198 tok/s/gpu 252 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[17:58:32] step    970 | loss 3.3406 aux 0.0121 | gnorm 0.119 | lr 5.06e-04 | 3111 ms/step 21,067 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[17:59:04] step    980 | loss 3.2582 aux 0.0122 | gnorm 0.136 | lr 5.03e-04 | 3184 ms/step 20,586 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[17:59:37] step    990 | loss 3.2446 aux 0.0121 | gnorm 0.120 | lr 5.01e-04 | 3221 ms/step 20,345 tok/s/gpu 254 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[18:00:08] step   1000 | loss 3.3042 aux 0.0121 | gnorm 0.141 | lr 4.99e-04 | 3185 ms/step 20,578 tok/s/gpu 257 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[18:00:11] step   1000 | val loss 3.2429
+[18:00:50] saved checkpoint /scratch-nvme/x-trainer-data/checkpoints/qwen3-30b-a3b-proxy24-fineweb-edu/ckpt_0001000
+[18:01:23] step   1010 | loss 3.2735 aux 0.0121 | gnorm 0.111 | lr 4.96e-04 | 3255 ms/step 20,136 tok/s/gpu 251 TFLOP/s/gpu MFU 25.4% | mem 64.6/66.7 GB
+[18:01:55] step   1020 | loss 3.3182 aux 0.0121 | gnorm 0.121 | lr 4.94e-04 | 3265 ms/step 20,070 tok/s/gpu 250 TFLOP/s/gpu MFU 25.3% | mem 64.6/66.7 GB
+[18:02:27] step   1030 | loss 3.2737 aux 0.0121 | gnorm 0.112 | lr 4.91e-04 | 3195 ms/step 20,514 tok/s/gpu 256 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[18:02:59] step   1040 | loss 3.2915 aux 0.0121 | gnorm 0.118 | lr 4.89e-04 | 3175 ms/step 20,639 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[18:03:31] step   1050 | loss 3.2785 aux 0.0122 | gnorm 0.110 | lr 4.86e-04 | 3181 ms/step 20,601 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[18:04:03] step   1060 | loss 3.2639 aux 0.0122 | gnorm 0.116 | lr 4.84e-04 | 3181 ms/step 20,601 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[18:04:34] step   1070 | loss 3.2541 aux 0.0121 | gnorm 0.122 | lr 4.82e-04 | 3187 ms/step 20,565 tok/s/gpu 257 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[18:05:07] step   1080 | loss 3.2064 aux 0.0120 | gnorm 0.103 | lr 4.79e-04 | 3278 ms/step 19,993 tok/s/gpu 249 TFLOP/s/gpu MFU 25.2% | mem 64.6/66.7 GB
+[18:05:39] step   1090 | loss 3.2604 aux 0.0121 | gnorm 0.106 | lr 4.76e-04 | 3202 ms/step 20,469 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[18:06:10] step   1100 | loss 3.2472 aux 0.0120 | gnorm 0.113 | lr 4.74e-04 | 3073 ms/step 21,325 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:06:40] step   1110 | loss 3.2444 aux 0.0120 | gnorm 0.124 | lr 4.71e-04 | 3035 ms/step 21,593 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:07:11] step   1120 | loss 3.2390 aux 0.0120 | gnorm 0.128 | lr 4.69e-04 | 3034 ms/step 21,602 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:07:41] step   1130 | loss 3.2173 aux 0.0121 | gnorm 0.110 | lr 4.66e-04 | 3031 ms/step 21,619 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:08:12] step   1140 | loss 3.2003 aux 0.0120 | gnorm 0.107 | lr 4.64e-04 | 3102 ms/step 21,127 tok/s/gpu 264 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[18:08:42] step   1150 | loss 3.1836 aux 0.0120 | gnorm 0.120 | lr 4.61e-04 | 3049 ms/step 21,497 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[18:09:13] step   1160 | loss 3.2216 aux 0.0121 | gnorm 0.119 | lr 4.58e-04 | 3015 ms/step 21,738 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:09:44] step   1170 | loss 3.2074 aux 0.0120 | gnorm 0.109 | lr 4.56e-04 | 3114 ms/step 21,047 tok/s/gpu 263 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[18:10:18] step   1180 | loss 3.1815 aux 0.0121 | gnorm 0.111 | lr 4.53e-04 | 3408 ms/step 19,231 tok/s/gpu 240 TFLOP/s/gpu MFU 24.2% | mem 64.6/66.7 GB
+[18:10:49] step   1190 | loss 3.1719 aux 0.0120 | gnorm 0.114 | lr 4.50e-04 | 3152 ms/step 20,792 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:11:22] step   1200 | loss 3.2139 aux 0.0119 | gnorm 0.108 | lr 4.47e-04 | 3227 ms/step 20,306 tok/s/gpu 253 TFLOP/s/gpu MFU 25.6% | mem 64.6/66.7 GB
+[18:11:53] step   1210 | loss 3.1868 aux 0.0120 | gnorm 0.112 | lr 4.45e-04 | 3126 ms/step 20,967 tok/s/gpu 262 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[18:12:25] step   1220 | loss 3.2058 aux 0.0120 | gnorm 0.106 | lr 4.42e-04 | 3200 ms/step 20,477 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[18:12:56] step   1230 | loss 3.1404 aux 0.0119 | gnorm 0.104 | lr 4.39e-04 | 3102 ms/step 21,128 tok/s/gpu 264 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[18:13:27] step   1240 | loss 3.1948 aux 0.0121 | gnorm 0.116 | lr 4.36e-04 | 3157 ms/step 20,758 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:14:00] step   1250 | loss 3.1492 aux 0.0120 | gnorm 0.113 | lr 4.34e-04 | 3252 ms/step 20,155 tok/s/gpu 251 TFLOP/s/gpu MFU 25.4% | mem 64.6/66.7 GB
+[18:14:03] step   1250 | val loss 3.1359
+[18:14:35] step   1260 | loss 3.1437 aux 0.0121 | gnorm 0.105 | lr 4.31e-04 | 3156 ms/step 20,769 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:15:06] step   1270 | loss 3.1580 aux 0.0119 | gnorm 0.102 | lr 4.28e-04 | 3170 ms/step 20,671 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[18:15:38] step   1280 | loss 3.1696 aux 0.0120 | gnorm 0.117 | lr 4.25e-04 | 3181 ms/step 20,599 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[18:16:10] step   1290 | loss 3.1799 aux 0.0120 | gnorm 0.122 | lr 4.22e-04 | 3149 ms/step 20,810 tok/s/gpu 260 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:16:41] step   1300 | loss 3.1686 aux 0.0118 | gnorm 0.114 | lr 4.19e-04 | 3104 ms/step 21,115 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[18:17:13] step   1310 | loss 3.1312 aux 0.0118 | gnorm 0.114 | lr 4.17e-04 | 3217 ms/step 20,374 tok/s/gpu 254 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[18:17:44] step   1320 | loss 3.1444 aux 0.0119 | gnorm 0.107 | lr 4.14e-04 | 3113 ms/step 21,051 tok/s/gpu 263 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[18:18:15] step   1330 | loss 3.1445 aux 0.0119 | gnorm 0.112 | lr 4.11e-04 | 3140 ms/step 20,872 tok/s/gpu 260 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[18:18:47] step   1340 | loss 3.1241 aux 0.0119 | gnorm 0.099 | lr 4.08e-04 | 3164 ms/step 20,714 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[18:19:19] step   1350 | loss 3.1223 aux 0.0118 | gnorm 0.126 | lr 4.05e-04 | 3237 ms/step 20,245 tok/s/gpu 253 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[18:19:51] step   1360 | loss 3.1818 aux 0.0119 | gnorm 0.105 | lr 4.02e-04 | 3162 ms/step 20,725 tok/s/gpu 259 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[18:20:23] step   1370 | loss 3.1353 aux 0.0119 | gnorm 0.121 | lr 3.99e-04 | 3246 ms/step 20,191 tok/s/gpu 252 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[18:20:55] step   1380 | loss 3.1365 aux 0.0118 | gnorm 0.112 | lr 3.96e-04 | 3159 ms/step 20,749 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:21:26] step   1390 | loss 3.1475 aux 0.0118 | gnorm 0.107 | lr 3.93e-04 | 3149 ms/step 20,813 tok/s/gpu 260 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:22:00] step   1400 | loss 3.1524 aux 0.0118 | gnorm 0.103 | lr 3.90e-04 | 3309 ms/step 19,808 tok/s/gpu 247 TFLOP/s/gpu MFU 25.0% | mem 64.6/66.7 GB
+[18:22:31] step   1410 | loss 3.1175 aux 0.0117 | gnorm 0.109 | lr 3.87e-04 | 3177 ms/step 20,627 tok/s/gpu 257 TFLOP/s/gpu MFU 26.0% | mem 64.6/66.7 GB
+[18:23:04] step   1420 | loss 3.1432 aux 0.0118 | gnorm 0.107 | lr 3.84e-04 | 3273 ms/step 20,021 tok/s/gpu 250 TFLOP/s/gpu MFU 25.2% | mem 64.6/66.7 GB
+[18:23:36] step   1430 | loss 3.1239 aux 0.0119 | gnorm 0.103 | lr 3.81e-04 | 3209 ms/step 20,425 tok/s/gpu 255 TFLOP/s/gpu MFU 25.8% | mem 64.6/66.7 GB
+[18:24:08] step   1440 | loss 3.1192 aux 0.0119 | gnorm 0.106 | lr 3.79e-04 | 3210 ms/step 20,418 tok/s/gpu 255 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[18:24:40] step   1450 | loss 3.1500 aux 0.0119 | gnorm 0.100 | lr 3.76e-04 | 3190 ms/step 20,544 tok/s/gpu 256 TFLOP/s/gpu MFU 25.9% | mem 64.6/66.7 GB
+[18:25:12] step   1460 | loss 3.1162 aux 0.0118 | gnorm 0.102 | lr 3.73e-04 | 3221 ms/step 20,349 tok/s/gpu 254 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[18:25:44] step   1470 | loss 3.1288 aux 0.0118 | gnorm 0.102 | lr 3.70e-04 | 3142 ms/step 20,857 tok/s/gpu 260 TFLOP/s/gpu MFU 26.3% | mem 64.6/66.7 GB
+[18:26:16] step   1480 | loss 3.1419 aux 0.0117 | gnorm 0.139 | lr 3.67e-04 | 3236 ms/step 20,252 tok/s/gpu 253 TFLOP/s/gpu MFU 25.5% | mem 64.6/66.7 GB
+[18:26:48] step   1490 | loss 3.0866 aux 0.0117 | gnorm 0.104 | lr 3.64e-04 | 3155 ms/step 20,770 tok/s/gpu 259 TFLOP/s/gpu MFU 26.2% | mem 64.6/66.7 GB
+[18:27:20] step   1500 | loss 3.0837 aux 0.0119 | gnorm 0.102 | lr 3.61e-04 | 3210 ms/step 20,414 tok/s/gpu 255 TFLOP/s/gpu MFU 25.7% | mem 64.6/66.7 GB
+[18:27:23] step   1500 | val loss 3.0521
+[18:27:55] step   1510 | loss 3.0598 aux 0.0118 | gnorm 0.104 | lr 3.58e-04 | 3260 ms/step 20,106 tok/s/gpu 251 TFLOP/s/gpu MFU 25.3% | mem 64.6/66.7 GB
+[18:28:26] step   1520 | loss 3.0784 aux 0.0118 | gnorm 0.111 | lr 3.55e-04 | 3041 ms/step 21,552 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:28:56] step   1530 | loss 3.0961 aux 0.0119 | gnorm 0.104 | lr 3.51e-04 | 3018 ms/step 21,716 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:29:26] step   1540 | loss 3.0805 aux 0.0117 | gnorm 0.097 | lr 3.48e-04 | 3026 ms/step 21,655 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:29:57] step   1550 | loss 3.1043 aux 0.0118 | gnorm 0.115 | lr 3.45e-04 | 3073 ms/step 21,329 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:30:27] step   1560 | loss 3.0929 aux 0.0118 | gnorm 0.108 | lr 3.42e-04 | 3018 ms/step 21,718 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:30:57] step   1570 | loss 3.0730 aux 0.0118 | gnorm 0.112 | lr 3.39e-04 | 2999 ms/step 21,851 tok/s/gpu 273 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:31:28] step   1580 | loss 3.0861 aux 0.0118 | gnorm 0.100 | lr 3.36e-04 | 3040 ms/step 21,559 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:31:57] step   1590 | loss 3.0542 aux 0.0118 | gnorm 0.115 | lr 3.33e-04 | 2982 ms/step 21,976 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:32:28] step   1600 | loss 3.0364 aux 0.0117 | gnorm 0.098 | lr 3.30e-04 | 3022 ms/step 21,684 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:32:57] step   1610 | loss 3.0710 aux 0.0117 | gnorm 0.104 | lr 3.27e-04 | 2989 ms/step 21,929 tok/s/gpu 274 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[18:33:27] step   1620 | loss 3.0907 aux 0.0119 | gnorm 0.105 | lr 3.24e-04 | 2980 ms/step 21,989 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:33:58] step   1630 | loss 2.9885 aux 0.0118 | gnorm 0.099 | lr 3.21e-04 | 3062 ms/step 21,400 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[18:34:28] step   1640 | loss 3.0638 aux 0.0117 | gnorm 0.101 | lr 3.18e-04 | 3012 ms/step 21,760 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:34:58] step   1650 | loss 3.0973 aux 0.0118 | gnorm 0.106 | lr 3.15e-04 | 3009 ms/step 21,782 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:35:28] step   1660 | loss 3.0789 aux 0.0116 | gnorm 0.101 | lr 3.12e-04 | 3017 ms/step 21,719 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:35:59] step   1670 | loss 3.0062 aux 0.0117 | gnorm 0.108 | lr 3.09e-04 | 3034 ms/step 21,597 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:36:28] step   1680 | loss 3.0585 aux 0.0117 | gnorm 0.098 | lr 3.06e-04 | 2984 ms/step 21,964 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:36:59] step   1690 | loss 3.0485 aux 0.0118 | gnorm 0.107 | lr 3.03e-04 | 3074 ms/step 21,316 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:37:29] step   1700 | loss 3.0146 aux 0.0117 | gnorm 0.101 | lr 3.00e-04 | 2991 ms/step 21,913 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[18:37:59] step   1710 | loss 3.0333 aux 0.0117 | gnorm 0.100 | lr 2.97e-04 | 2981 ms/step 21,982 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:38:29] step   1720 | loss 3.0518 aux 0.0116 | gnorm 0.101 | lr 2.94e-04 | 3009 ms/step 21,779 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:39:00] step   1730 | loss 3.0432 aux 0.0116 | gnorm 0.101 | lr 2.91e-04 | 3089 ms/step 21,215 tok/s/gpu 265 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[18:39:30] step   1740 | loss 3.0482 aux 0.0116 | gnorm 0.101 | lr 2.88e-04 | 3009 ms/step 21,781 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:40:00] step   1750 | loss 3.0669 aux 0.0117 | gnorm 0.097 | lr 2.85e-04 | 3039 ms/step 21,564 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:40:03] step   1750 | val loss 2.9854
+[18:40:33] step   1760 | loss 3.0325 aux 0.0118 | gnorm 0.094 | lr 2.82e-04 | 3014 ms/step 21,743 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:41:03] step   1770 | loss 3.0398 aux 0.0116 | gnorm 0.095 | lr 2.79e-04 | 2988 ms/step 21,936 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:41:34] step   1780 | loss 3.0278 aux 0.0116 | gnorm 0.094 | lr 2.76e-04 | 3071 ms/step 21,339 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:42:04] step   1790 | loss 3.0276 aux 0.0116 | gnorm 0.099 | lr 2.73e-04 | 2983 ms/step 21,972 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:42:34] step   1800 | loss 3.0465 aux 0.0116 | gnorm 0.097 | lr 2.70e-04 | 2979 ms/step 22,001 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[18:43:04] step   1810 | loss 2.9690 aux 0.0116 | gnorm 0.094 | lr 2.67e-04 | 3055 ms/step 21,452 tok/s/gpu 268 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[18:43:34] step   1820 | loss 3.0148 aux 0.0116 | gnorm 0.094 | lr 2.64e-04 | 3014 ms/step 21,743 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:44:05] step   1830 | loss 3.0250 aux 0.0115 | gnorm 0.096 | lr 2.61e-04 | 3056 ms/step 21,445 tok/s/gpu 268 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[18:44:35] step   1840 | loss 3.0051 aux 0.0116 | gnorm 0.094 | lr 2.58e-04 | 3020 ms/step 21,698 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:45:05] step   1850 | loss 2.9953 aux 0.0115 | gnorm 0.098 | lr 2.56e-04 | 3015 ms/step 21,738 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:45:36] step   1860 | loss 2.9877 aux 0.0117 | gnorm 0.097 | lr 2.53e-04 | 3050 ms/step 21,485 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[18:46:06] step   1870 | loss 2.9701 aux 0.0115 | gnorm 0.101 | lr 2.50e-04 | 3026 ms/step 21,656 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:46:37] step   1880 | loss 2.9997 aux 0.0115 | gnorm 0.106 | lr 2.47e-04 | 3074 ms/step 21,323 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:47:07] step   1890 | loss 2.9773 aux 0.0116 | gnorm 0.108 | lr 2.44e-04 | 3014 ms/step 21,747 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:47:37] step   1900 | loss 2.9868 aux 0.0116 | gnorm 0.100 | lr 2.41e-04 | 3035 ms/step 21,595 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:48:07] step   1910 | loss 2.9596 aux 0.0117 | gnorm 0.114 | lr 2.38e-04 | 3011 ms/step 21,763 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:48:38] step   1920 | loss 2.9601 aux 0.0116 | gnorm 0.096 | lr 2.35e-04 | 3083 ms/step 21,258 tok/s/gpu 265 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[18:49:09] step   1930 | loss 2.9800 aux 0.0116 | gnorm 0.095 | lr 2.33e-04 | 3061 ms/step 21,407 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[18:49:39] step   1940 | loss 2.9573 aux 0.0116 | gnorm 0.093 | lr 2.30e-04 | 3050 ms/step 21,488 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[18:50:10] step   1950 | loss 2.9750 aux 0.0116 | gnorm 0.097 | lr 2.27e-04 | 3033 ms/step 21,609 tok/s/gpu 270 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:50:40] step   1960 | loss 2.9896 aux 0.0116 | gnorm 0.092 | lr 2.24e-04 | 3031 ms/step 21,623 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:51:10] step   1970 | loss 2.9900 aux 0.0115 | gnorm 0.098 | lr 2.21e-04 | 3002 ms/step 21,830 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:51:40] step   1980 | loss 2.9610 aux 0.0116 | gnorm 0.108 | lr 2.19e-04 | 3037 ms/step 21,582 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:52:10] step   1990 | loss 3.0176 aux 0.0115 | gnorm 0.100 | lr 2.16e-04 | 3001 ms/step 21,836 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:52:40] step   2000 | loss 2.9388 aux 0.0114 | gnorm 0.095 | lr 2.13e-04 | 2995 ms/step 21,881 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[18:52:43] step   2000 | val loss 2.9290
+[18:53:24] saved checkpoint /scratch-nvme/x-trainer-data/checkpoints/qwen3-30b-a3b-proxy24-fineweb-edu/ckpt_0002000
+[18:53:56] step   2010 | loss 2.9110 aux 0.0115 | gnorm 0.092 | lr 2.10e-04 | 3125 ms/step 20,975 tok/s/gpu 262 TFLOP/s/gpu MFU 26.4% | mem 64.6/66.7 GB
+[18:54:26] step   2020 | loss 2.9865 aux 0.0115 | gnorm 0.100 | lr 2.08e-04 | 3041 ms/step 21,553 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:54:56] step   2030 | loss 2.9798 aux 0.0114 | gnorm 0.100 | lr 2.05e-04 | 2996 ms/step 21,875 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[18:55:26] step   2040 | loss 2.9648 aux 0.0114 | gnorm 0.094 | lr 2.02e-04 | 3030 ms/step 21,627 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[18:55:57] step   2050 | loss 2.9620 aux 0.0114 | gnorm 0.091 | lr 2.00e-04 | 3075 ms/step 21,311 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[18:56:27] step   2060 | loss 2.9339 aux 0.0115 | gnorm 0.096 | lr 1.97e-04 | 2997 ms/step 21,869 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[18:56:58] step   2070 | loss 2.9642 aux 0.0114 | gnorm 0.099 | lr 1.94e-04 | 3050 ms/step 21,484 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[18:57:28] step   2080 | loss 2.8932 aux 0.0115 | gnorm 0.091 | lr 1.92e-04 | 3044 ms/step 21,530 tok/s/gpu 269 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[18:57:58] step   2090 | loss 2.9519 aux 0.0117 | gnorm 0.096 | lr 1.89e-04 | 3018 ms/step 21,715 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:58:29] step   2100 | loss 2.9494 aux 0.0115 | gnorm 0.095 | lr 1.87e-04 | 3035 ms/step 21,591 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[18:58:59] step   2110 | loss 2.8870 aux 0.0116 | gnorm 0.092 | lr 1.84e-04 | 3012 ms/step 21,758 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[18:59:29] step   2120 | loss 2.9771 aux 0.0115 | gnorm 0.100 | lr 1.82e-04 | 3008 ms/step 21,789 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[18:59:59] step   2130 | loss 2.9582 aux 0.0115 | gnorm 0.095 | lr 1.79e-04 | 2981 ms/step 21,981 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:00:29] step   2140 | loss 2.9489 aux 0.0116 | gnorm 0.093 | lr 1.76e-04 | 3007 ms/step 21,791 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:00:59] step   2150 | loss 2.9765 aux 0.0115 | gnorm 0.097 | lr 1.74e-04 | 3079 ms/step 21,288 tok/s/gpu 266 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[19:01:29] step   2160 | loss 2.9560 aux 0.0115 | gnorm 0.100 | lr 1.72e-04 | 2979 ms/step 22,003 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:01:59] step   2170 | loss 2.8779 aux 0.0115 | gnorm 0.089 | lr 1.69e-04 | 3004 ms/step 21,816 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:02:29] step   2180 | loss 2.9290 aux 0.0115 | gnorm 0.095 | lr 1.67e-04 | 3015 ms/step 21,738 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:03:00] step   2190 | loss 2.9481 aux 0.0115 | gnorm 0.091 | lr 1.64e-04 | 3041 ms/step 21,550 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[19:03:30] step   2200 | loss 2.9598 aux 0.0114 | gnorm 0.093 | lr 1.62e-04 | 2995 ms/step 21,881 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:04:00] step   2210 | loss 2.9222 aux 0.0115 | gnorm 0.095 | lr 1.60e-04 | 3025 ms/step 21,668 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:04:30] step   2220 | loss 2.9770 aux 0.0115 | gnorm 0.098 | lr 1.57e-04 | 3005 ms/step 21,810 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:05:00] step   2230 | loss 2.9556 aux 0.0114 | gnorm 0.098 | lr 1.55e-04 | 3005 ms/step 21,812 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:05:30] step   2240 | loss 2.9660 aux 0.0115 | gnorm 0.093 | lr 1.53e-04 | 2979 ms/step 22,000 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:06:00] step   2250 | loss 2.8971 aux 0.0115 | gnorm 0.097 | lr 1.50e-04 | 3040 ms/step 21,561 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[19:06:03] step   2250 | val loss 2.8853
+[19:06:33] step   2260 | loss 2.9115 aux 0.0116 | gnorm 0.109 | lr 1.48e-04 | 3006 ms/step 21,802 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:07:03] step   2270 | loss 2.9042 aux 0.0113 | gnorm 0.093 | lr 1.46e-04 | 2972 ms/step 22,052 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:07:34] step   2280 | loss 2.9296 aux 0.0114 | gnorm 0.098 | lr 1.44e-04 | 3047 ms/step 21,506 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[19:08:03] step   2290 | loss 2.9347 aux 0.0113 | gnorm 0.092 | lr 1.41e-04 | 2993 ms/step 21,897 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:08:35] step   2300 | loss 2.8972 aux 0.0115 | gnorm 0.090 | lr 1.39e-04 | 3168 ms/step 20,685 tok/s/gpu 258 TFLOP/s/gpu MFU 26.1% | mem 64.6/66.7 GB
+[19:09:05] step   2310 | loss 2.8578 aux 0.0114 | gnorm 0.092 | lr 1.37e-04 | 2999 ms/step 21,852 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:09:35] step   2320 | loss 2.9191 aux 0.0114 | gnorm 0.090 | lr 1.35e-04 | 3010 ms/step 21,772 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:10:05] step   2330 | loss 2.8978 aux 0.0114 | gnorm 0.091 | lr 1.33e-04 | 2987 ms/step 21,944 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:10:36] step   2340 | loss 2.9228 aux 0.0113 | gnorm 0.090 | lr 1.31e-04 | 3100 ms/step 21,144 tok/s/gpu 264 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[19:11:06] step   2350 | loss 2.9114 aux 0.0114 | gnorm 0.091 | lr 1.29e-04 | 2991 ms/step 21,912 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:11:36] step   2360 | loss 2.8851 aux 0.0113 | gnorm 0.089 | lr 1.27e-04 | 3016 ms/step 21,726 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:12:07] step   2370 | loss 2.8878 aux 0.0114 | gnorm 0.090 | lr 1.25e-04 | 3051 ms/step 21,481 tok/s/gpu 268 TFLOP/s/gpu MFU 27.1% | mem 64.6/66.7 GB
+[19:12:36] step   2380 | loss 2.9188 aux 0.0114 | gnorm 0.094 | lr 1.23e-04 | 2982 ms/step 21,980 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:13:07] step   2390 | loss 2.8943 aux 0.0114 | gnorm 0.106 | lr 1.21e-04 | 3078 ms/step 21,292 tok/s/gpu 266 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[19:13:37] step   2400 | loss 2.9545 aux 0.0113 | gnorm 0.094 | lr 1.19e-04 | 3003 ms/step 21,827 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:14:07] step   2410 | loss 2.8735 aux 0.0115 | gnorm 0.089 | lr 1.17e-04 | 2977 ms/step 22,017 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:14:37] step   2420 | loss 2.9116 aux 0.0115 | gnorm 0.099 | lr 1.15e-04 | 3016 ms/step 21,727 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:15:08] step   2430 | loss 2.8725 aux 0.0114 | gnorm 0.092 | lr 1.14e-04 | 3056 ms/step 21,446 tok/s/gpu 268 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[19:15:38] step   2440 | loss 2.8723 aux 0.0114 | gnorm 0.090 | lr 1.12e-04 | 2983 ms/step 21,971 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:16:08] step   2450 | loss 2.9210 aux 0.0112 | gnorm 0.091 | lr 1.10e-04 | 3009 ms/step 21,781 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:16:38] step   2460 | loss 2.9318 aux 0.0114 | gnorm 0.093 | lr 1.08e-04 | 3059 ms/step 21,426 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[19:17:08] step   2470 | loss 2.9134 aux 0.0115 | gnorm 0.092 | lr 1.07e-04 | 2995 ms/step 21,884 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:17:39] step   2480 | loss 2.8707 aux 0.0113 | gnorm 0.092 | lr 1.05e-04 | 3038 ms/step 21,571 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[19:18:08] step   2490 | loss 2.8629 aux 0.0113 | gnorm 0.092 | lr 1.03e-04 | 2976 ms/step 22,023 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:18:39] step   2500 | loss 2.8971 aux 0.0113 | gnorm 0.089 | lr 1.02e-04 | 3020 ms/step 21,702 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:18:42] step   2500 | val loss 2.8516
+[19:19:11] step   2510 | loss 2.8379 aux 0.0114 | gnorm 0.097 | lr 9.99e-05 | 2982 ms/step 21,976 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:19:41] step   2520 | loss 2.8876 aux 0.0113 | gnorm 0.090 | lr 9.84e-05 | 2977 ms/step 22,012 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:20:12] step   2530 | loss 2.8888 aux 0.0114 | gnorm 0.093 | lr 9.68e-05 | 3098 ms/step 21,155 tok/s/gpu 264 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[19:20:42] step   2540 | loss 2.8779 aux 0.0112 | gnorm 0.090 | lr 9.53e-05 | 2978 ms/step 22,003 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:21:12] step   2550 | loss 2.8276 aux 0.0114 | gnorm 0.093 | lr 9.38e-05 | 3005 ms/step 21,807 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:21:42] step   2560 | loss 2.8855 aux 0.0114 | gnorm 0.097 | lr 9.24e-05 | 3006 ms/step 21,799 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:22:12] step   2570 | loss 2.8524 aux 0.0114 | gnorm 0.094 | lr 9.10e-05 | 3025 ms/step 21,662 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:22:42] step   2580 | loss 2.8721 aux 0.0114 | gnorm 0.092 | lr 8.96e-05 | 2970 ms/step 22,063 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:23:13] step   2590 | loss 2.8777 aux 0.0114 | gnorm 0.088 | lr 8.82e-05 | 3085 ms/step 21,243 tok/s/gpu 265 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[19:23:43] step   2600 | loss 2.9022 aux 0.0113 | gnorm 0.090 | lr 8.69e-05 | 3010 ms/step 21,774 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:24:13] step   2610 | loss 2.8885 aux 0.0114 | gnorm 0.091 | lr 8.56e-05 | 2980 ms/step 21,993 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:24:43] step   2620 | loss 2.8490 aux 0.0114 | gnorm 0.088 | lr 8.43e-05 | 3004 ms/step 21,817 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:25:13] step   2630 | loss 2.8481 aux 0.0112 | gnorm 0.091 | lr 8.31e-05 | 3062 ms/step 21,402 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[19:25:43] step   2640 | loss 2.8662 aux 0.0114 | gnorm 0.091 | lr 8.18e-05 | 3003 ms/step 21,821 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:26:13] step   2650 | loss 2.8640 aux 0.0113 | gnorm 0.093 | lr 8.07e-05 | 2978 ms/step 22,007 tok/s/gpu 275 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:26:44] step   2660 | loss 2.8407 aux 0.0114 | gnorm 0.094 | lr 7.95e-05 | 3070 ms/step 21,349 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[19:27:14] step   2670 | loss 2.8900 aux 0.0112 | gnorm 0.090 | lr 7.84e-05 | 2974 ms/step 22,037 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:27:45] step   2680 | loss 2.8683 aux 0.0113 | gnorm 0.090 | lr 7.73e-05 | 3093 ms/step 21,191 tok/s/gpu 264 TFLOP/s/gpu MFU 26.7% | mem 64.6/66.7 GB
+[19:28:14] step   2690 | loss 2.8313 aux 0.0114 | gnorm 0.091 | lr 7.63e-05 | 2987 ms/step 21,941 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:28:45] step   2700 | loss 2.8623 aux 0.0113 | gnorm 0.090 | lr 7.53e-05 | 3021 ms/step 21,696 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:29:14] step   2710 | loss 2.8838 aux 0.0113 | gnorm 0.092 | lr 7.43e-05 | 2982 ms/step 21,976 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:29:45] step   2720 | loss 2.8630 aux 0.0114 | gnorm 0.093 | lr 7.33e-05 | 3061 ms/step 21,407 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[19:30:15] step   2730 | loss 2.8790 aux 0.0112 | gnorm 0.092 | lr 7.24e-05 | 2990 ms/step 21,918 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:30:45] step   2740 | loss 2.8587 aux 0.0114 | gnorm 0.089 | lr 7.15e-05 | 3000 ms/step 21,845 tok/s/gpu 272 TFLOP/s/gpu MFU 27.5% | mem 64.6/66.7 GB
+[19:31:15] step   2750 | loss 2.8228 aux 0.0112 | gnorm 0.092 | lr 7.06e-05 | 2988 ms/step 21,932 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:31:18] step   2750 | val loss 2.8267
+[19:31:48] step   2760 | loss 2.8762 aux 0.0113 | gnorm 0.091 | lr 6.98e-05 | 2991 ms/step 21,911 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:32:18] step   2770 | loss 2.8373 aux 0.0113 | gnorm 0.089 | lr 6.90e-05 | 3029 ms/step 21,640 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:32:49] step   2780 | loss 2.8649 aux 0.0113 | gnorm 0.093 | lr 6.83e-05 | 3066 ms/step 21,375 tok/s/gpu 267 TFLOP/s/gpu MFU 27.0% | mem 64.6/66.7 GB
+[19:33:19] step   2790 | loss 2.8316 aux 0.0113 | gnorm 0.090 | lr 6.75e-05 | 3028 ms/step 21,642 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:33:49] step   2800 | loss 2.8405 aux 0.0113 | gnorm 0.092 | lr 6.68e-05 | 3033 ms/step 21,611 tok/s/gpu 270 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[19:34:21] step   2810 | loss 2.8491 aux 0.0114 | gnorm 0.092 | lr 6.62e-05 | 3122 ms/step 20,991 tok/s/gpu 262 TFLOP/s/gpu MFU 26.5% | mem 64.6/66.7 GB
+[19:34:52] step   2820 | loss 2.8489 aux 0.0113 | gnorm 0.096 | lr 6.55e-05 | 3105 ms/step 21,105 tok/s/gpu 263 TFLOP/s/gpu MFU 26.6% | mem 64.6/66.7 GB
+[19:35:22] step   2830 | loss 2.8380 aux 0.0113 | gnorm 0.091 | lr 6.50e-05 | 3031 ms/step 21,620 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:35:53] step   2840 | loss 2.8564 aux 0.0113 | gnorm 0.091 | lr 6.44e-05 | 3072 ms/step 21,333 tok/s/gpu 266 TFLOP/s/gpu MFU 26.9% | mem 64.6/66.7 GB
+[19:36:23] step   2850 | loss 2.8391 aux 0.0114 | gnorm 0.090 | lr 6.39e-05 | 3012 ms/step 21,755 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:36:53] step   2860 | loss 2.8378 aux 0.0113 | gnorm 0.089 | lr 6.34e-05 | 3040 ms/step 21,559 tok/s/gpu 269 TFLOP/s/gpu MFU 27.2% | mem 64.6/66.7 GB
+[19:37:23] step   2870 | loss 2.8762 aux 0.0112 | gnorm 0.093 | lr 6.29e-05 | 2978 ms/step 22,004 tok/s/gpu 274 TFLOP/s/gpu MFU 27.7% | mem 64.6/66.7 GB
+[19:37:53] step   2880 | loss 2.8466 aux 0.0112 | gnorm 0.090 | lr 6.25e-05 | 2994 ms/step 21,890 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:38:23] step   2890 | loss 2.8897 aux 0.0113 | gnorm 0.092 | lr 6.21e-05 | 2974 ms/step 22,036 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:38:52] step   2900 | loss 2.8155 aux 0.0113 | gnorm 0.091 | lr 6.17e-05 | 2967 ms/step 22,087 tok/s/gpu 276 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:39:23] step   2910 | loss 2.8565 aux 0.0112 | gnorm 0.089 | lr 6.14e-05 | 3085 ms/step 21,247 tok/s/gpu 265 TFLOP/s/gpu MFU 26.8% | mem 64.6/66.7 GB
+[19:39:53] step   2920 | loss 2.8449 aux 0.0112 | gnorm 0.089 | lr 6.11e-05 | 2972 ms/step 22,050 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:40:23] step   2930 | loss 2.8361 aux 0.0112 | gnorm 0.091 | lr 6.09e-05 | 2996 ms/step 21,872 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:40:53] step   2940 | loss 2.8423 aux 0.0113 | gnorm 0.091 | lr 6.06e-05 | 2990 ms/step 21,919 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:41:23] step   2950 | loss 2.8528 aux 0.0112 | gnorm 0.089 | lr 6.04e-05 | 3023 ms/step 21,677 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:41:53] step   2960 | loss 2.8743 aux 0.0113 | gnorm 0.091 | lr 6.03e-05 | 2968 ms/step 22,081 tok/s/gpu 275 TFLOP/s/gpu MFU 27.8% | mem 64.6/66.7 GB
+[19:42:23] step   2970 | loss 2.8668 aux 0.0113 | gnorm 0.093 | lr 6.02e-05 | 3017 ms/step 21,725 tok/s/gpu 271 TFLOP/s/gpu MFU 27.4% | mem 64.6/66.7 GB
+[19:42:53] step   2980 | loss 2.8233 aux 0.0112 | gnorm 0.089 | lr 6.01e-05 | 3030 ms/step 21,628 tok/s/gpu 270 TFLOP/s/gpu MFU 27.3% | mem 64.6/66.7 GB
+[19:43:23] step   2990 | loss 2.8621 aux 0.0114 | gnorm 0.090 | lr 6.00e-05 | 2963 ms/step 22,122 tok/s/gpu 276 TFLOP/s/gpu MFU 27.9% | mem 64.6/66.7 GB
+[19:43:53] step   3000 | loss 2.7970 aux 0.0112 | gnorm 0.089 | lr 6.00e-05 | 2993 ms/step 21,897 tok/s/gpu 273 TFLOP/s/gpu MFU 27.6% | mem 64.6/66.7 GB
+[19:43:56] step   3000 | val loss 2.8102
+[19:44:31] saved checkpoint /scratch-nvme/x-trainer-data/checkpoints/qwen3-30b-a3b-proxy24-fineweb-edu/ckpt_0003000

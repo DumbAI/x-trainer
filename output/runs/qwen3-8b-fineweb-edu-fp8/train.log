@@ -1,0 +1,52 @@
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/noetik/workspace/x-trainer/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[04:51:21] world=8 dense: GTP8 x replica1 | experts: EP1 x EGTP1 x replica8 | params total 8.190B active 8.190B | global batch 128 x 4096 tokens, micro 4, accum 4 | FP8 block linears (TE current scaling); MFU is vs the BF16 dense peak
+[04:51:35] step      0 | val loss 12.7538
+[04:51:45] step      1 | loss 12.7521 aux 0.0000 | gnorm 4.918 | lr 3.00e-06 | 10112 ms/step 6,481 tok/s/gpu 318 TFLOP/s/gpu MFU 32.1% | mem 71.8/72.8 GB
+[04:52:25] step     10 | loss 10.5576 aux 0.0000 | gnorm 20.648 | lr 3.00e-05 | 4499 ms/step 14,568 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:53:10] step     20 | loss 8.8713 aux 0.0000 | gnorm 16.448 | lr 6.00e-05 | 4485 ms/step 14,611 tok/s/gpu 716 TFLOP/s/gpu MFU 72.4% | mem 75.9/76.6 GB
+[04:53:55] step     30 | loss 7.5421 aux 0.0000 | gnorm 3.037 | lr 9.00e-05 | 4487 ms/step 14,606 tok/s/gpu 716 TFLOP/s/gpu MFU 72.4% | mem 75.9/76.6 GB
+[04:54:40] step     40 | loss 7.3397 aux 0.0000 | gnorm 4.864 | lr 1.20e-04 | 4480 ms/step 14,629 tok/s/gpu 717 TFLOP/s/gpu MFU 72.5% | mem 75.9/76.6 GB
+[04:55:25] step     50 | loss 7.0777 aux 0.0000 | gnorm 3.736 | lr 1.50e-04 | 4498 ms/step 14,570 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:56:10] step     60 | loss 6.8502 aux 0.0000 | gnorm 3.341 | lr 1.80e-04 | 4498 ms/step 14,571 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:56:55] step     70 | loss 6.7552 aux 0.0000 | gnorm 5.937 | lr 2.10e-04 | 4500 ms/step 14,564 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:57:40] step     80 | loss 6.5857 aux 0.0000 | gnorm 4.486 | lr 2.40e-04 | 4500 ms/step 14,563 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:58:25] step     90 | loss 6.4919 aux 0.0000 | gnorm 1.863 | lr 2.70e-04 | 4500 ms/step 14,563 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:59:10] step    100 | loss 6.4344 aux 0.0000 | gnorm 3.089 | lr 3.00e-04 | 4500 ms/step 14,564 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[04:59:13] step    100 | val loss 6.3680
+[04:59:58] step    110 | loss 6.3187 aux 0.0000 | gnorm 3.326 | lr 2.99e-04 | 4503 ms/step 14,554 tok/s/gpu 714 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:00:43] step    120 | loss 6.2247 aux 0.0000 | gnorm 1.143 | lr 2.94e-04 | 4500 ms/step 14,564 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[05:01:28] step    130 | loss 6.0847 aux 0.0000 | gnorm 1.841 | lr 2.86e-04 | 4500 ms/step 14,562 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[05:02:14] step    140 | loss 6.0378 aux 0.0000 | gnorm 1.672 | lr 2.75e-04 | 4544 ms/step 14,422 tok/s/gpu 707 TFLOP/s/gpu MFU 71.5% | mem 75.9/76.6 GB
+[05:02:59] step    150 | loss 5.9411 aux 0.0000 | gnorm 1.761 | lr 2.62e-04 | 4499 ms/step 14,566 tok/s/gpu 714 TFLOP/s/gpu MFU 72.2% | mem 75.9/76.6 GB
+[05:03:44] step    160 | loss 5.8403 aux 0.0000 | gnorm 1.596 | lr 2.46e-04 | 4505 ms/step 14,548 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:04:29] step    170 | loss 5.7512 aux 0.0000 | gnorm 1.021 | lr 2.28e-04 | 4507 ms/step 14,541 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:05:14] step    180 | loss 5.5968 aux 0.0000 | gnorm 1.368 | lr 2.09e-04 | 4510 ms/step 14,532 tok/s/gpu 713 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:05:59] step    190 | loss 5.4391 aux 0.0000 | gnorm 0.672 | lr 1.88e-04 | 4505 ms/step 14,548 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:06:44] step    200 | loss 5.3865 aux 0.0000 | gnorm 0.833 | lr 1.67e-04 | 4509 ms/step 14,533 tok/s/gpu 713 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:06:47] step    200 | val loss 5.3019
+[05:07:32] step    210 | loss 5.2758 aux 0.0000 | gnorm 0.574 | lr 1.46e-04 | 4509 ms/step 14,535 tok/s/gpu 713 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:08:17] step    220 | loss 5.1311 aux 0.0000 | gnorm 0.996 | lr 1.25e-04 | 4506 ms/step 14,545 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:09:02] step    230 | loss 5.0419 aux 0.0000 | gnorm 0.455 | lr 1.06e-04 | 4508 ms/step 14,538 tok/s/gpu 713 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:09:48] step    240 | loss 5.0486 aux 0.0000 | gnorm 0.392 | lr 8.74e-05 | 4508 ms/step 14,537 tok/s/gpu 713 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:10:33] step    250 | loss 4.9647 aux 0.0000 | gnorm 0.312 | lr 7.11e-05 | 4508 ms/step 14,539 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:11:18] step    260 | loss 4.8941 aux 0.0000 | gnorm 0.295 | lr 5.70e-05 | 4507 ms/step 14,540 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:12:03] step    270 | loss 4.8416 aux 0.0000 | gnorm 0.297 | lr 4.57e-05 | 4513 ms/step 14,520 tok/s/gpu 712 TFLOP/s/gpu MFU 72.0% | mem 75.9/76.6 GB
+[05:12:48] step    280 | loss 4.7881 aux 0.0000 | gnorm 0.281 | lr 3.73e-05 | 4503 ms/step 14,553 tok/s/gpu 714 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:13:33] step    290 | loss 4.8324 aux 0.0000 | gnorm 0.246 | lr 3.20e-05 | 4504 ms/step 14,549 tok/s/gpu 713 TFLOP/s/gpu MFU 72.1% | mem 75.9/76.6 GB
+[05:14:19] step    300 | loss 4.7660 aux 0.0000 | gnorm 0.235 | lr 3.00e-05 | 4563 ms/step 14,362 tok/s/gpu 704 TFLOP/s/gpu MFU 71.2% | mem 75.9/76.6 GB
+[05:14:22] step    300 | val loss 4.7239

@@ -1,0 +1,28 @@
+[project]
+name = "xtrainer"
+version = "0.1.0"
+description = "Minimal PyTorch LLM training framework implementing Generalized Tensor Parallelism (GTP, arXiv:2611.32057)"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.8",
+    "numpy",
+    "tokenizers",
+    "huggingface_hub",
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "transformers", "safetensors", "matplotlib"]
+# parallel.fp8: FP8 block linears. transformer-engine-torch builds against the installed torch (needs nvcc):
+#   uv pip install --no-build-isolation "transformer_engine[pytorch,core_cu13]==2.21.0"
+fp8 = ["transformer_engine[pytorch,core_cu13]==2.21.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["xtrainer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

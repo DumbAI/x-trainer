@@ -1,0 +1,41 @@
+# Qwen3-30B-A3B layer dimensions at half depth (24 of 48 layers; the paper's proxy methodology):
+# 128 experts top-8, ~15.7B total / ~2B active params. Dense GTP8, experts EP8 on one 8x H100 node.
+# Trained from scratch, no activation recompute (micro-batch 2 fits in ~61 GB with fp32 Adam).
+[model]
+preset = "qwen3-30b-a3b-proxy24"
+aux_loss_coef = 0.01        # from random init the router needs stronger balancing than Qwen3's 1e-3
+
+[parallel]
+dense_r = 8
+ep = 8
+expert_r = 1
+compute_dtype = "bf16"
+grad_reduce_dtype = "fp32"
+recompute = false
+gather_impl = "copy_engine" # weight all-gathers as NVLink peer copies (no SMs taken from GEMMs)
+lookahead = 2
+max_inflight_rs = 6
+
+[optim]
+name = "adamw"
+lr = 6e-4
+min_lr_ratio = 0.1
+schedule = "cosine"
+warmup_steps = 200
+weight_decay = 0.1
+grad_clip = 1.0
+
+[data]
+path = "/scratch-nvme/x-trainer-data/fineweb-edu-10BT-qwen3"
+seq_len = 4096
+
+[train]
+run_name = "qwen3-30b-a3b-proxy24-fineweb-edu"
+steps = 3000
+global_batch = 128          # 0.52M tokens / step
+micro_batch = 2
+log_every = 10
+eval_every = 250
+eval_batches = 20
+ckpt_every = 1000
+ckpt_dir = "/scratch-nvme/x-trainer-data/checkpoints/qwen3-30b-a3b-proxy24-fineweb-edu"

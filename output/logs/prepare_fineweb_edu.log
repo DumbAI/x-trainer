@@ -1,0 +1,102 @@
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:04<01:03,  4.86s/it]Fetching 14 files:  14%|█▍        | 2/14 [00:06<00:33,  2.82s/it]Fetching 14 files:  21%|██▏       | 3/14 [00:06<00:20,  1.83s/it]Fetching 14 files:  29%|██▊       | 4/14 [00:07<00:13,  1.37s/it]Fetching 14 files:  36%|███▌      | 5/14 [00:08<00:10,  1.20s/it]Fetching 14 files:  43%|████▎     | 6/14 [00:08<00:06,  1.20it/s]Fetching 14 files:  50%|█████     | 7/14 [00:08<00:04,  1.68it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:10<00:06,  1.03s/it]Fetching 14 files:  64%|██████▍   | 9/14 [00:10<00:03,  1.31it/s]Fetching 14 files:  71%|███████▏  | 10/14 [00:11<00:03,  1.29it/s]Fetching 14 files:  79%|███████▊  | 11/14 [00:13<00:03,  1.04s/it]Fetching 14 files:  86%|████████▌ | 12/14 [00:13<00:01,  1.24it/s]Fetching 14 files: 100%|██████████| 14/14 [00:14<00:00,  1.86it/s]Fetching 14 files: 100%|██████████| 14/14 [00:14<00:00,  1.00s/it]
+[prepare] 14 parquet files ready in 14s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[prepare] tokenizing 9673 row groups with 128 workers
+[prepare] 100/9673 row groups, 0.10B tokens, 22s
+[prepare] 200/9673 row groups, 0.21B tokens, 25s
+[prepare] 300/9673 row groups, 0.31B tokens, 27s
+[prepare] 400/9673 row groups, 0.41B tokens, 29s
+[prepare] 500/9673 row groups, 0.52B tokens, 32s
+[prepare] 600/9673 row groups, 0.62B tokens, 35s
+[prepare] 700/9673 row groups, 0.72B tokens, 37s
+[prepare] 800/9673 row groups, 0.82B tokens, 40s
+[prepare] 900/9673 row groups, 0.93B tokens, 42s
+[prepare] 1000/9673 row groups, 1.03B tokens, 44s
+[prepare] 1100/9673 row groups, 1.13B tokens, 47s
+[prepare] 1200/9673 row groups, 1.23B tokens, 50s
+[prepare] 1300/9673 row groups, 1.33B tokens, 52s
+[prepare] 1400/9673 row groups, 1.44B tokens, 54s
+[prepare] 1500/9673 row groups, 1.54B tokens, 58s
+[prepare] 1600/9673 row groups, 1.64B tokens, 60s
+[prepare] 1700/9673 row groups, 1.75B tokens, 62s
+[prepare] 1800/9673 row groups, 1.85B tokens, 65s
+[prepare] 1900/9673 row groups, 1.95B tokens, 67s
+[prepare] 2000/9673 row groups, 2.05B tokens, 69s
+[prepare] 2100/9673 row groups, 2.16B tokens, 72s
+[prepare] 2200/9673 row groups, 2.26B tokens, 74s
+[prepare] 2300/9673 row groups, 2.36B tokens, 77s
+[prepare] 2400/9673 row groups, 2.46B tokens, 80s
+[prepare] 2500/9673 row groups, 2.56B tokens, 82s
+[prepare] 2600/9673 row groups, 2.67B tokens, 84s
+[prepare] 2700/9673 row groups, 2.77B tokens, 87s
+[prepare] 2800/9673 row groups, 2.87B tokens, 89s
+[prepare] 2900/9673 row groups, 2.97B tokens, 91s
+[prepare] 3000/9673 row groups, 3.07B tokens, 94s
+[prepare] 3100/9673 row groups, 3.17B tokens, 96s
+[prepare] 3200/9673 row groups, 3.27B tokens, 99s
+[prepare] 3300/9673 row groups, 3.37B tokens, 101s
+[prepare] 3400/9673 row groups, 3.47B tokens, 103s
+[prepare] 3500/9673 row groups, 3.57B tokens, 106s
+[prepare] 3600/9673 row groups, 3.67B tokens, 108s
+[prepare] 3700/9673 row groups, 3.77B tokens, 110s
+[prepare] 3800/9673 row groups, 3.87B tokens, 113s
+[prepare] 3900/9673 row groups, 3.97B tokens, 116s
+[prepare] 4000/9673 row groups, 4.07B tokens, 118s
+[prepare] 4100/9673 row groups, 4.17B tokens, 120s
+[prepare] 4200/9673 row groups, 4.28B tokens, 123s
+[prepare] 4300/9673 row groups, 4.38B tokens, 125s
+[prepare] 4400/9673 row groups, 4.48B tokens, 128s
+[prepare] 4500/9673 row groups, 4.58B tokens, 130s
+[prepare] 4600/9673 row groups, 4.68B tokens, 133s
+[prepare] 4700/9673 row groups, 4.79B tokens, 135s
+[prepare] 4800/9673 row groups, 4.89B tokens, 138s
+[prepare] 4900/9673 row groups, 4.99B tokens, 140s
+[prepare] 5000/9673 row groups, 5.09B tokens, 143s
+[prepare] 5100/9673 row groups, 5.20B tokens, 145s
+[prepare] 5200/9673 row groups, 5.30B tokens, 147s
+[prepare] 5300/9673 row groups, 5.40B tokens, 150s
+[prepare] 5400/9673 row groups, 5.50B tokens, 153s
+[prepare] 5500/9673 row groups, 5.61B tokens, 154s
+[prepare] 5600/9673 row groups, 5.71B tokens, 158s
+[prepare] 5700/9673 row groups, 5.81B tokens, 160s
+[prepare] 5800/9673 row groups, 5.92B tokens, 162s
+[prepare] 5900/9673 row groups, 6.02B tokens, 165s
+[prepare] 6000/9673 row groups, 6.13B tokens, 167s
+[prepare] 6100/9673 row groups, 6.23B tokens, 170s
+[prepare] 6200/9673 row groups, 6.33B tokens, 172s
+[prepare] 6300/9673 row groups, 6.43B tokens, 174s
+[prepare] 6400/9673 row groups, 6.54B tokens, 177s
+[prepare] 6500/9673 row groups, 6.64B tokens, 180s
+[prepare] 6600/9673 row groups, 6.75B tokens, 183s
+[prepare] 6700/9673 row groups, 6.85B tokens, 185s
+[prepare] 6800/9673 row groups, 6.96B tokens, 188s
+[prepare] 6900/9673 row groups, 7.06B tokens, 190s
+[prepare] 7000/9673 row groups, 7.17B tokens, 192s
+[prepare] 7100/9673 row groups, 7.28B tokens, 195s
+[prepare] 7200/9673 row groups, 7.38B tokens, 198s
+[prepare] 7300/9673 row groups, 7.48B tokens, 200s
+[prepare] 7400/9673 row groups, 7.59B tokens, 202s
+[prepare] 7500/9673 row groups, 7.69B tokens, 205s
+[prepare] 7600/9673 row groups, 7.79B tokens, 207s
+[prepare] 7700/9673 row groups, 7.89B tokens, 210s
+[prepare] 7800/9673 row groups, 7.99B tokens, 212s
+[prepare] 7900/9673 row groups, 8.10B tokens, 215s
+[prepare] 8000/9673 row groups, 8.20B tokens, 217s
+[prepare] 8100/9673 row groups, 8.30B tokens, 219s
+[prepare] 8200/9673 row groups, 8.40B tokens, 222s
+[prepare] 8300/9673 row groups, 8.51B tokens, 224s
+[prepare] 8400/9673 row groups, 8.61B tokens, 227s
+[prepare] 8500/9673 row groups, 8.71B tokens, 229s
+[prepare] 8600/9673 row groups, 8.81B tokens, 231s
+[prepare] 8700/9673 row groups, 8.91B tokens, 234s
+[prepare] 8800/9673 row groups, 9.01B tokens, 236s
+[prepare] 8900/9673 row groups, 9.11B tokens, 239s
+[prepare] 9000/9673 row groups, 9.21B tokens, 241s
+[prepare] 9100/9673 row groups, 9.32B tokens, 244s
+[prepare] 9200/9673 row groups, 9.42B tokens, 246s
+[prepare] 9300/9673 row groups, 9.52B tokens, 249s
+[prepare] 9400/9673 row groups, 9.62B tokens, 251s
+[prepare] 9500/9673 row groups, 9.72B tokens, 253s
+[prepare] 9600/9673 row groups, 9.83B tokens, 255s
+[prepare] 9673/9673 row groups, 9.90B tokens, 256s
+[prepare] done: train 9.88B tokens, val 20.8M tokens -> /scratch-nvme/x-trainer-data/fineweb-edu-10BT-qwen3/manifest.json (257s)

@@ -1,0 +1,40 @@
+# Qwen3-8B dense from scratch on FineWeb-Edu, 8x H100 (one NVLink domain), tuned for MFU:
+# GTP8 with copy-engine weight all-gathers, no activation recompute, micro-batch 4 (fits with bf16 Adam moments).
+# Same as qwen3_8b_fineweb.toml with the block linears (qkv, o, gate_up, down) as FP8 GEMMs: Transformer Engine
+# current scaling, HYBRID format (E4M3 activations/weights, E5M2 gradients). LM head and attention stay BF16.
+[model]
+preset = "qwen3-8b"
+
+[parallel]
+dense_r = 8
+compute_dtype = "bf16"
+grad_reduce_dtype = "bf16"   # gradient reduce-scatter in bf16, accumulated into fp32 shard gradients
+gather_impl = "copy_engine"
+lookahead = 2
+max_inflight_rs = 6
+recompute = false
+fp8 = true
+
+[optim]
+name = "adamw"
+lr = 3e-4
+min_lr_ratio = 0.1
+schedule = "cosine"
+warmup_steps = 100
+weight_decay = 0.1
+grad_clip = 1.0
+state_dtype = "bf16"         # Adam moments in bf16 (update math in fp32): frees 4 GB/GPU for micro-batch 4
+
+[data]
+path = "/scratch-nvme/x-trainer-data/fineweb-edu-10BT-qwen3"
+seq_len = 4096
+
+[train]
+run_name = "qwen3-8b-fineweb-edu-fp8"
+steps = 300
+global_batch = 128          # 0.52M tokens / step
+micro_batch = 4
+log_every = 10
+eval_every = 100
+eval_batches = 10
+ckpt_every = 0

@@ -1,0 +1,44 @@
+# Continued pretraining of the released Qwen/Qwen3-30B-A3B-Base (all 48 layers, 128 experts top-8,
+# 30.5B total / 3.3B active params) on FineWeb-Edu, on one 8x H100 80GB node.
+#
+# Memory plan (per GPU): dense weights GTP8-sharded, experts EP8 (16 experts / GPU); fp32 master + bf16 compute
+# shard + fp32 grad + bf16 Adam moments = 14 B/param * 3.8B params = 53 GB, + activations with per-block
+# recompute at micro-batch 4 x 4096 -> ~68 GB peak.
+#
+#   torchrun --nproc-per-node 8 -m xtrainer.train configs/qwen3_30b_a3b_base_fineweb.toml
+[model]
+preset = "qwen3-30b-a3b"
+
+[parallel]
+dense_r = 8
+ep = 8
+expert_r = 1
+compute_dtype = "bf16"
+grad_reduce_dtype = "fp32"
+recompute = true
+
+[optim]
+name = "adamw"
+state_dtype = "bf16"
+lr = 1e-5                   # continued pretraining: low peak lr, re-warmed then cosine-decayed
+min_lr_ratio = 0.1
+schedule = "cosine"
+warmup_steps = 100
+weight_decay = 0.1
+grad_clip = 1.0
+
+[data]
+path = "/scratch-nvme/x-trainer-data/fineweb-edu-10BT-qwen3"
+seq_len = 4096
+
+[train]
+run_name = "qwen3-30b-a3b-base-fineweb-edu"
+init_from_hf = "/scratch-nvme/x-trainer-data/models/Qwen3-30B-A3B-Base"
+ckpt_dir = "/scratch-nvme/x-trainer-data/checkpoints/qwen3-30b-a3b-base-fineweb-edu"   # ~245 GB each
+steps = 2000                # 2000 x 0.52M = 1.05B tokens
+global_batch = 128          # 0.52M tokens / step
+micro_batch = 4             # 4 grad-accumulation micro-steps per GPU
+log_every = 1
+eval_every = 100
+eval_batches = 8            # 8 x 32 seqs x 4096 = 1.05M val tokens
+ckpt_every = 500
