@@ -1,0 +1,41 @@
+# Qwen3-8B dense from scratch on the FULL FineWeb-Edu (all 110 dumps, ~1.5T Qwen3 tokens), 8x H100, FP8 block linears.
+# Parallel / optimizer settings are those of qwen3_8b_fineweb_fp8.toml (72% MFU); a ~1-day budget:
+# 18k steps x 0.52M tokens = 9.4B tokens (~4.6 s/step), so no sequence repeats.
+# Data: python -m xtrainer.data.prepare --pattern 'data/*/*.parquet' --out /scratch-nvme/x-trainer-data/fineweb-edu-qwen3
+[model]
+preset = "qwen3-8b"
+
+[parallel]
+dense_r = 8
+compute_dtype = "bf16"
+grad_reduce_dtype = "bf16"   # gradient reduce-scatter in bf16, accumulated into fp32 shard gradients
+gather_impl = "copy_engine"
+lookahead = 2
+max_inflight_rs = 6
+recompute = false
+fp8 = true
+
+[optim]
+name = "adamw"
+lr = 3e-4
+min_lr_ratio = 0.1
+schedule = "cosine"
+warmup_steps = 500
+weight_decay = 0.1
+grad_clip = 1.0
+state_dtype = "bf16"         # Adam moments in bf16 (update math in fp32): frees 4 GB/GPU for micro-batch 4
+
+[data]
+path = "/scratch-nvme/x-trainer-data/fineweb-edu-qwen3"
+seq_len = 4096
+
+[train]
+run_name = "qwen3-8b-fineweb-edu-full-fp8"
+steps = 18000
+global_batch = 128          # 0.52M tokens / step
+micro_batch = 4
+log_every = 100
+eval_every = 1000
+eval_batches = 20
+ckpt_every = 5000           # ~66 GB each (fp32 master + bf16 Adam moments)
+ckpt_dir = "/scratch-nvme/x-trainer-data/checkpoints/qwen3-8b-fineweb-edu-full-fp8"

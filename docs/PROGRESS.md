@@ -39,6 +39,10 @@ Data and weights live on the local NVMe (`/scratch-nvme/x-trainer-data`).
   `torch.distributed._symmetric_memory` buffers take no SMs (dense all-gather path).
 * Data: `/scratch-nvme/x-trainer-data/fineweb-edu-10BT-qwen3` = FineWeb-Edu sample-10BT, Qwen3 tokenizer,
   9.88B train / 20.8M val tokens (uint32 + manifest.json). `/etc/hosts` is a bind-mounted *file*, not a dir.
+* Full FineWeb-Edu: `/scratch-nvme/x-trainer-data/fineweb-edu-qwen3` = all 110 dumps (`data/*/*.parquet`, 2410
+  files, 4.5 TB parquet, revision 87f09149ef): 1567.3B train tokens in 25,065 shards of 64 row groups, val 20.3M
+  tokens (the last shard). Download ~1.7 GB/s (~45 min);
+  tokenizing is CPU-bound at ~43M tok/s on 176 workers (96 cores x SMT), 10.0 h.
 * Weights: `/scratch-nvme/x-trainer-data/models/Qwen3-30B-A3B-Base` (57 GB, config == preset `qwen3-30b-a3b`).
 * NCCL on this node: AG 8 MB 0.05 ms, 512 MB ~310 GB/s busbw; all-to-all 128 MB/rank 0.46 ms (~240 GB/s).
 * c10d host cost ≈ 70 µs per async collective (55 µs with `TORCH_NCCL_TRACE_BUFFER_SIZE=0`, now the default).
@@ -115,3 +119,10 @@ Data and weights live on the local NVMe (`/scratch-nvme/x-trainer-data`).
   84-100% of contiguous throughput). Gathered weights byte-identical to TE's quantization of the full weight
   (NCCL and copy-engine gathers); suite 69/69. 300-step 8B run: 72.1% MFU (was 70.9%), memory unchanged,
   val 4.724. Previous run kept as output/runs/qwen3-8b-fineweb-edu-fp8-actfused.
+* 2026-12-14 — full FineWeb-Edu. `data/prepare.py` now downloads in parallel and tokenizes each file as it lands,
+  writes one token file per 64 row groups (one per row group would be ~1.5M files: the loader's per-file memmaps
+  would exceed vm.max_map_count) under the repo path (stems collide across dumps), and pins the dataset
+  revision in the manifest. Same tokens as before (one 10BT file byte-identical). Started a 1-day Qwen3-8B FP8
+  run on it (configs/qwen3_8b_fineweb_edu_full_fp8.toml: 18k steps = 9.4B tokens, loss logged every 100 steps),
+  launched automatically when tokenization finishes. The user chose the 1-day budget; a full epoch of 8B
+  would take ~5 months on this node.

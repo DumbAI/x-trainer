@@ -67,6 +67,9 @@ uv venv .venv && uv pip install --python .venv/bin/python -e '.[dev]'
 
 # data: FineWeb-Edu sample-10BT, Qwen3 tokenizer -> /scratch-nvme/x-trainer-data (≈10B tokens, ~5 min)
 .venv/bin/python -m xtrainer.data.prepare
+# full FineWeb-Edu (all dumps, 4.5 TB parquet -> 1.57T tokens, 10 h on 192 CPUs)
+.venv/bin/python -m xtrainer.data.prepare --pattern 'data/*/*.parquet' --workers 176 \
+    --out /scratch-nvme/x-trainer-data/fineweb-edu-qwen3
 
 # Qwen3-30B-A3B-Base continued pretraining on 8 GPUs (background; see configs/qwen3_30b_a3b_base_fineweb.toml)
 scripts/launch.sh configs/qwen3_30b_a3b_base_fineweb.toml
